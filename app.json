@@ -1,0 +1,50 @@
+{
+  "expo": {
+    "name": "Nemo",
+    "slug": "nemo",
+    "scheme": "nemo",
+    "version": "1.0.0",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#FFFCF8",
+    "icon": "./assets/nemo-icon.png",
+    "plugins": [
+      "expo-router",
+      [
+        "expo-notifications",
+        {
+          "color": "#0FA58C"
+        }
+      ],
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "Allow Nemo to listen when you answer questions or chat by voice."
+        }
+      ],
+      "expo-status-bar",
+      "expo-audio",
+      "expo-font",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/nemo-icon.png",
+          "imageWidth": 200,
+          "backgroundColor": "#FFFCF8"
+        }
+      ],
+      "expo-asset"
+    ],
+    "android": {
+      "package": "com.nemo.finance",
+      "versionCode": 1,
+      "backgroundColor": "#FFFCF8",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/nemo-icon.png",
+        "backgroundColor": "#FFFCF8"
+      },
+      "permissions": [
+        "RECORD_AUDIO"
+      ]
+    }
+  }
+}
